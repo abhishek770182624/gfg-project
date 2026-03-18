@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conversational AI Data Dashboard</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <!-- Phosphor Icons for modern icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="logo">
+                <i class="ph ph-chart-polar"></i>
+                <h2>AI Dash</h2>
+            </div>
+            
+            <div class="settings-section hidden">
+                <h3>Settings</h3>
+                <div class="input-group">
+                    <label for="apiKey">Gemini API Key</label>
+                    <input type="password" id="apiKey" placeholder="Securely configured in backend" disabled value="hidden-key" />
+                </div>
+            </div>
+
+            <div class="upload-section">
+                <h3>Data Source</h3>
+                <div class="drop-zone" id="dropZone">
+                    <i class="ph ph-upload-simple upload-icon"></i>
+                    <p>Drag & Drop CSV or <span class="highlight">Browse</span></p>
+                    <input type="file" id="fileInput" accept=".csv" hidden>
+                </div>
+                <div id="uploadStatus" class="status-message"></div>
+                
+                <div id="schemaInfo" class="schema-info hidden">
+                    <h4>Loaded Columns</h4>
+                    <ul id="columnList"></ul>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <header class="top-nav">
+                <h1>Conversational Business Intelligence</h1>
+                <p>Ask questions about your data in plain English.</p>
+            </header>
+
+            <div class="dashboard-area" id="dashboardArea">
+                <!-- Empty State -->
+                <div class="empty-state" id="emptyState">
+                    <i class="ph ph-magic-wand magic-icon"></i>
+                    <h2>No data loaded</h2>
+                    <p>Upload a CSV to start generating dashboards.</p>
+                </div>
+
+                <!-- Charts will be dynamically injected here -->
+            </div>
+
+            <!-- Chat Interface -->
+            <div class="chat-interface glass-panel">
+                <div class="chat-history" id="chatHistory">
+                    <!-- Messages go here -->
+                </div>
+                
+                <div class="chat-input-area">
+                    <form id="queryForm">
+                        <button type="button" id="clearBtn" class="secondary-btn" title="Clear Chat History" disabled>
+                            <i class="ph ph-trash"></i>
+                        </button>
+                        <input type="text" id="queryInput" placeholder="e.g., Show me total revenue by region as a bar chart" disabled />
+                        <button type="submit" id="sendBtn" disabled>
+                            <i class="ph ph-paper-plane-right"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

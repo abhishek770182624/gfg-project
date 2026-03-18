@@ -1,0 +1,17 @@
+Date,Region,Category,Revenue,Units_Sold
+2023-01-01,North,Electronics,15000,50
+2023-01-05,South,Furniture,8000,20
+2023-01-12,East,Electronics,12000,40
+2023-01-15,West,Clothing,5000,100
+2023-02-01,North,Furniture,20000,45
+2023-02-10,South,Electronics,18000,60
+2023-02-14,East,Clothing,7500,150
+2023-02-28,West,Furniture,12500,30
+2023-03-05,North,Clothing,9000,180
+2023-03-12,South,Furniture,11000,25
+2023-03-18,East,Electronics,21000,70
+2023-03-22,West,Electronics,14000,45
+2023-04-01,North,Electronics,16000,55
+2023-04-08,South,Clothing,6000,120
+2023-04-15,East,Furniture,19000,50
+2023-04-20,West,Clothing,8500,170
